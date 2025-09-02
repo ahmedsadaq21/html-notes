@@ -1,0 +1,88 @@
+/* external CSS style sheet */
+img {
+  /* CSS property goes here */
+  height: 100 px;
+  width: 300 px;
+}
+element selector p {
+  color: brown;
+}
+h1 {
+  text-align: center;
+}
+h1,
+h2 {
+  background-color: brown;
+}
+/* class selector */
+.text1 {
+  background-color: blue;
+}
+
+/* ID selector */
+#text2 {
+  background-color: aqua;
+}
+
+.text3 {
+  background-color: aquamarine;
+}
+#text4 {
+  background-color: blueviolet;
+}
+.text5 {
+  background-color: bisque;
+}
+/* universal selector */
+* {
+  text-align: center;
+}
+
+/* css padding
+create space around elements inside containers or boders */
+.container1 {
+  padding-top: 50px;
+  padding: bottom 50px;
+  padding: right 80px;
+  padding-left: 80px;
+}
+
+.image box {
+  border: 20px crimson;
+  padding: 50px 70px 50px 70px;
+}
+/* css  table*/
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: brown;
+}
+
+table,
+th,
+td {
+  border: 1px solid chartreuse;
+  text-align: left;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  padding-top: 20px;
+}
+
+th {
+  background-color: aqua;
+}
+/* Hover effect*/
+tr:hover {
+  background-color: blue;
+}
+p:hover {
+  background-color: azure;
+}

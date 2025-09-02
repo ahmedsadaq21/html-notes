@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>day 20</title>
+  </head>
+  <style>
+    /* unvisited link */
+    a:link {
+      color: yellow;
+    }
+    /* visited link */
+    a:visited {
+      color: gray;
+    }
+    /* hover effect */
+    a.highlit:hover {
+      color: red;
+    }
+    /* hover over item */
+    p.text {
+      display: none;
+      background-color: yellow;
+      padding: 20px;
+    }
+    div.message:hover p {
+      display: block;
+    }
+    /* first-child */
+    p:first-child {
+      color: green;
+    }
+    /* first-line */
+    p.text2::first-line {
+      color: red;
+      font-variant: small-caps;
+    }
+    /* before element */
+    h1.heading::before {
+      content: url("images/icon.png");
+      padding-right: 20px;
+    }
+    /* marker element */
+    ::marker {
+      color: blue;
+      font-size: 25px;
+    }
+    /* selection element */
+    ::selection {
+      color: red;
+      background-color: yellow;
+    }
+  </style>
+  <body>
+    <h1>pseudo classes</h1>
+    <div>
+      <!--links-->
+      <a href="h://inceptor.co.ke/">inceptor</a>
+      <br />
+      <a href="h://inceptor.co.ke/">inceptor2</a>
+    </div>
+    <div class="message">
+      select the text to show a message
+      <p>Hello there my name is sadaq</p>
+    </div>
+    <br />
+    <br />
+    <h1>:first-child class</h1>
+
+    <p>This is some text</p>
+    <p>This is some text</p>
+
+    <div>
+      <p>This is some text</p>
+      <p>This is some text</p>
+    </div>
+    <h1>pseudo elements</h1>
+    <div>
+      <p class="text2">
+        Antimalarial medications can treat malaria and clear the infection from 
+        your body, but it’s important to start treatment as soon as possible. If
+        malaria isn’t treated properly, it can cause serious health problems,
+        including permanent organ damage and death. Your provider will prescribe
+        medications to kill the type of Plasmodium parasite responsible for your
+        infection. Some parasites are resistant to malaria drugs
+      </p>
+    </div>
+    <h1 class="heading">the image will appear before the element</h1>
+
+    <!-- marker element-->
+
+    <ul>
+      <li>tea</li>
+      <li>milk</li>
+      <li>soda</li>
+    </ul>
+
+    <ol>
+      <li>sadq</li>
+      <li>stive</li>
+      <li>abwaka</li>
+    </ol>
+  </body>
+</html>

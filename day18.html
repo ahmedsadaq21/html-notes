@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    span.a {
+      display: inline; /* the default for span */
+      width: 100px;
+      height: 100px;
+      padding: 5px;
+      border: 1px solid blue;
+      background-color: red;
+    }
+
+    span.b {
+      display: inline-block;
+      width: 100px;
+      height: 100px;
+      padding: 5px;
+      border: 1px solid blue;
+      background-color: red;
+    }
+
+    span.c {
+      display: block;
+      width: 100px;
+      height: 100px;
+      padding: 5px;
+      border: 1px solid blue;
+      background-color: red;
+    }
+  </style>
+  <body>
+    <h1>The Display Property</h1>
+    <h2>display:inline</h2>
+    <div>
+      Antimalarial medications can treat malaria and clear the infection from
+      your body, but it’s important to start treatment as soon as possible. If
+      malaria isn’t treated properly, it can cause
+      <span class="a">serious</span> <span class="a">health</span> problems,
+      including permanent organ damage and death. Your provider will prescribe
+      medications to kill the type of Plasmodium parasite responsible for your
+      infection. Some parasites are resistant to malaria drugs
+    </div>
+    <h2>display: inline-bloc</h2>
+    <div>
+      Antimalarial medications can treat malaria and clear the infection from
+      your body, but it’s important to start treatment as soon as possible. If
+      malaria isn’t treated properly, it can cause
+      <span class="b">serious</span> <span class="b">health</span> problems,
+      including permanent organ damage and death. Your provider will prescribe
+      medications to kill the type of Plasmodium parasite responsible for your
+      infection. Some parasites are resistant to malaria drugs
+    </div>
+    <h2>display: block</h2>
+    <div>
+      Antimalarial medications can treat malaria and clear the infection from
+      your body, but it’s important to start treatment as soon as possible. If
+      malaria isn’t treated properly, it can cause
+      <span class="a c">serious</span> <span class="c">health</span> problems,
+      including permanent organ damage and death. Your provider will prescribe
+      medications to kill the type of Plasmodium parasite responsible for your
+      infection. Some parasites are resistant to malaria drugs
+    </div>
+  </body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      li {
+        display: inline;
+      }
+      span {
+        display: block;
+      }
+      .hidden {
+        display: none;
+      }
+      .hidden2 {
+        visibility: hidden;
+      }
+      .max-width {
+        border: 2px solid black;
+        background-color: blue;
+        max-width: 500px;
+      }
+      .sticky {
+        border: 2px solid black;
+        background-color: rebeccapurple;
+        position: sticky;
+        top: 0;
+      }
+      .relative {
+        border: 2px solid black;
+        background-color: red;
+        position: relative;
+        left: 50px;
+      }
+      .static {
+        border: 2px solid black;
+        background-color: yellow;
+      }
+      .absolute {
+        border: 2px solid black;
+        background-color: green;
+        position: absolute;
+        top: 80px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sticky">
+      <p>
+        The problem with the above occurs when the browser window is smaller
+        than the width of the element. The browser then adds a horizontal
+        scrollbar to the page.
+      </p>
+    </div>
+    <ul>
+      <li><a href="/html/default.asp" target="_blank">HTML</a></li>
+      <li><a href="/css/default.asp" target="_blank">CSS</a></li>
+      <li><a href="/js/default.asp" target="_blank">JavaScript</a></li>
+    </ul>
+    <span> line 1 </span>
+
+    <span> line 2 </span>
+    <span> line 3 </span>
+    <span> line 4 </span>
+    <span> line 5 </span>
+    <div>
+      <h2>heading 1</h2>
+      <h2 class="hidden">this heading will be hidden</h2>
+      <h3>heading 3</h3>
+      <h2 class="hidden2">this heading will be hidden</h2>
+      <h2>heading 4</h2>
+    </div>
+    <div>
+      <p class="max-width">
+        The problem with the above occurs when the browser window is smaller
+        than the width of the element. The browser then adds a horizontal
+        scrollbar to the page.
+      </p>
+    </div>
+
+    <div class="relative">
+      <p>
+        The problem with the above occurs when the browser window is smaller
+        than the width of the element. The browser then adds a horizontal
+        scrollbar to the page.
+      </p>
+      <div class="absolute">
+        <p>
+          The problem with the above occurs when the browser window is smaller
+          than the width of the element. The browser then adds a horizontal
+          scrollbar to the page.
+        </p>
+      </div>
+    </div>
+    <br />
+    <br />
+    <div class="static">
+      <p>
+        
+        page. The problem with the above occurs when the browser window isThe problem with the above occurs when the browser window is smaller
+        than the width of the element. The browser then adds a horizontal
+        scrollbar to the page. The problem with the above occurs when the
+        browser window is smaller than the width of the element. The browser
+        then adds a horizontal scrollbar to the page. The problem with the above
+        occurs when the browser window is smaller than the width of the element.
+        The browser then adds a horizontal scrollbar to the page. The problem
+        with the above occurs when the browser window is smaller than the width
+        of the element. The browser then adds a horizontal scrollbar to the
+        smaller than the width of the element. The browser then adds a
+        horizontal scrollbar to the page. The problem with the above occurs when
+        the browser window is smaller than the width of the element. The browser
+        then adds a horizontal scrollbar to the page. The problem with the above
+        occurs when the browser window is smaller than the width of the element.
+        The browser then adds a horizontal scrollbar to the page. The problem
+        with the above occurs when the browser window is smaller than the width
+        of the element. The browser then adds a horizontal scrollbar to the
+        page. The problem with the above occurs when the browser window is
+        smaller than the width of the element. The browser then adds a
+        horizontal scrollbar to the page. The problem with the above occurs when
+        the browser window is smaller than the width of the element. The browser
+        then adds a horizontal scrollbar to the page. The problem with the above
+        occurs when the browser window is smaller than the width of the element.
+        The browser then adds a horizontal scrollbar to the page. The problem
+        with the above occurs when the browser window is smaller than the width
+        of the element. The browser then adds a horizontal scrollbar to the
+        page. The problem with the above occurs when the browser window is
+        smaller than the width of the element. The browser then adds a
+        horizontal scrollbar to the page. The problem with the above occurs when
+        the browser window is smaller than the width of the element. The browser
+        then adds a horizontal scrollbar to the page. The problem with the above
+        occurs when the browser window is smaller than the width of the element.
+        The browser then adds a horizontal scrollbar to the page. The problem
+        with the above occurs when the browser window is smaller than the width
+        of the element. The browser then adds a horizontal scrollbar to the
+        page.
+      </p>
+    </div>
+    <div class="container">
+      <div class="blackbox">blackbox</div>
+      <div class="graybox">graybox</div>
+      <div class="greenbox">greenbox</div>
+    </div>
+  </body>
+</html>

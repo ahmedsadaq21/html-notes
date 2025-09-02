@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <h1>Over Lapping Elements</h1>
+  <style>
+    .container {
+      position: relative;
+    }
+    .blackbox {
+      position: relative;
+      border: 2px solid black;
+      height: 100px;
+      margin: 30px;
+    }
+
+    .graybox {
+      position: relative;
+      border: 2px solid gray;
+      height: 60px;
+      width: 70%;
+      left: 50px;
+      top: 50px;
+    }
+    .greenbox {
+      position: absolute;
+      border: 2px solid green;
+      width: 35%;
+      left: 270px;
+      top: -15%;
+      height: 100px;
+    }
+    .image1 {
+      position: absolute;
+      left: 0;
+      top: 0;
+      z-index: -1;
+    }
+    .image2 {
+      width: 170px;
+      height: 1170px;
+      margin-left: 15px;
+      float: right;
+    }
+
+    .div1 {
+      background-color: red;
+      float: left;
+      padding: 15px;
+    }
+    .div2 {
+      background-color: blue;
+      float: left;
+      padding: 15px;
+    }
+    .div3 {
+      background-color: yellow;
+      float: left;
+      padding: 15px;
+    }
+  </style>
+
+  <div class="container">
+    <div class="blackbox">blackbox</div>
+    <div class="graybox">graybox</div>
+    <div class="greenbox">greenbox</div>
+  </div>
+  <br />
+  <div>
+    <!-- z index applied-->
+    <h4>heading</h4>
+    <img class="image1" src="images/icon.png" alt="" />
+    <p>because image has a z-index of -1, it will be placed behind the text</p>
+  </div>
+  <h1>CSS FLOAT</h1>
+  <div>
+    <p>this image will FLOAT on the right side of our screen</p>
+    <p><img class="image2" src="images/images.jpg" alt="" /></p>
+    <p>
+      The availability of ACTs and other control measures have contributed
+      heavily to the reduction in malaria-related mortality in the last 20
+      years. Despite the effectiveness of ACTs against malaria, evidence
+      of partial resistance to artemisinin – a delay in malaria parasite
+      clearance – has arisen in malaria-endemic regions, posing a risk to
+      continued progress.
+    </p>
+  </div>
+  <h2>float next to each other</h2>
+  <div>
+    <div class="div1">box 1</div>
+    <div class="div2">box 2</div>
+    <div class="div3">box 3</div>
+  </div>
+  <body></body>
+</html>
